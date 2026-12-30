@@ -1,0 +1,5 @@
+{
+  "buildCommand": "node tools/build.js",
+  "outputDirectory": "dist",
+  "framework": null
+}
